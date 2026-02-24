@@ -1,0 +1,6 @@
+{
+  "name": "@o8m/shared-events",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.js"
+}

@@ -1,0 +1,28 @@
+# Node
+**/node_modules
+npm-debug.log*
+
+# Flutter / Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+pub_cache/
+.puro/
+apps/.puro/
+**/pub_cache/
+**/.puro/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+**/.env
